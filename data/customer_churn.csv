@@ -1,0 +1,22 @@
+customer_id,tenure_months,contract_type,monthly_charges,support_tickets,payment_method,churn
+CUST-001,2,Month-to-month,1299,3,Digital Wallet,Yes
+CUST-002,18,One year,899,1,Credit Card,No
+CUST-003,5,Month-to-month,1499,4,UPI,Yes
+CUST-004,26,Two year,799,0,Credit Card,No
+CUST-005,9,Month-to-month,1199,2,Digital Wallet,Yes
+CUST-006,14,One year,999,1,UPI,No
+CUST-007,3,Month-to-month,1599,5,Digital Wallet,Yes
+CUST-008,31,Two year,699,0,Bank Transfer,No
+CUST-009,7,Month-to-month,1399,3,UPI,Yes
+CUST-010,22,One year,949,1,Credit Card,No
+CUST-011,11,Month-to-month,1099,2,Bank Transfer,No
+CUST-012,4,Month-to-month,1525,4,Digital Wallet,Yes
+CUST-013,19,One year,875,1,UPI,No
+CUST-014,34,Two year,725,0,Credit Card,No
+CUST-015,6,Month-to-month,1449,3,UPI,Yes
+CUST-016,16,One year,1049,2,Bank Transfer,No
+CUST-017,1,Month-to-month,1699,5,Digital Wallet,Yes
+CUST-018,28,Two year,765,0,Credit Card,No
+CUST-019,8,Month-to-month,1249,3,UPI,Yes
+CUST-020,20,One year,925,1,Bank Transfer,No
+
